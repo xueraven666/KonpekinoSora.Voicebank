@@ -160,11 +160,16 @@
     letter-spacing:.02em;
   }
   #mycoeiroink-download .mycoe-joke strong {color:#a9c7ff;}
+  #download #retake-download .download-main,
+  #download #retake-download .download-side {
+    height:auto;
+  }
   #download #mycoeiroink-download .download-main,
   #download #mycoeiroink-download .download-side {
     height:auto;
     min-height:350px;
   }
+  #retake-download .retake-style-description,
   #mycoeiroink-download .mycoe-style-description {
     margin:18px 0 20px;
     padding:4px 0 4px 15px;
@@ -208,7 +213,7 @@
 誰かの影ではなく、今の声で歌う。
 冷たく、鋭く、感情的に。</p>
       <div class="tags">
-        <span class="tag">EMO</span><span class="tag">POST-HARDCORE</span><span class="tag">SCREAMO</span><span class="tag">6-PITCH VCV</span>
+        <span class="tag">EMO</span><span class="tag">POST-HARDCORE</span><span class="tag">SCREAMO</span><span class="tag">7-PITCH VCV</span>
       </div>
     </div>
     <div class="intro-side">
@@ -228,17 +233,17 @@
   <div class="wrap">
     <div class="section-head">
       <div><div class="kicker">VOICE LIBRARY</div><h2>VOICEBANK</h2></div>
-      <div class="section-note">追加音源「WEIGHTLESS」配布中です。</div>
+      <div class="section-note">本格的なデスボイス特化型連続音多音階音源になっちゃった</div>
     </div>
     <div class="grid">
       <div class="card span-8">
-        <div class="card-label">MAIN BANK</div><div class="big">6-PITCH JAPANESE VCV</div>
+        <div class="card-label">MAIN BANK</div><div class="big">7-PITCH JAPANESE VCV</div>
         <p>冷たく鋭い、やや中性的な声質。以前よりも発音にこだわり、感情的な歌唱表現を重視したRetake。</p>
-        <div class="voice-lines"><span>F3</span><span>A3</span><span>C4</span><span>F4</span><span>A4</span><span>C5</span></div>
+        <div class="voice-lines"><span>F3</span><span>A3</span><span>C4</span><span>F4</span><span>A4</span><span>C5</span><span>D#5</span></div>
       </div>
       <div class="card span-4">
-        <div class="card-label">SIDE / EXTRAS</div><div class="big">WEIGHTLESS + EVIL</div>
-        <p>5音階表情音源「WEIGHTLESS」<br>邪悪囁き / Evil Whisper<br>グロウル / Growl</p>
+        <div class="card-label">SIDE / EXTRAS</div><div class="big">WEIGHTLESS + EVIL WHISPER + S±</div>
+        <p>6音階弱音源 / Weightless<br>邪悪囁き / Evil Whisper<br>3音階デスボイス / Harsh vocals</p>
       </div>
       <div class="card span-4"><div class="card-label">VOICE TYPE</div><div class="big">COLD / SHARP</div><p>冷たく鋭い、やや中性的。中音域～高音域を得意とする。</p></div>
       <div class="card span-4"><div class="card-label">LANGUAGE</div><div class="big">日本語</div><p>VCV / 連続音。UTAU・OpenUtau等で利用可能。</p></div>
@@ -265,7 +270,7 @@
           <button class="gallery-arrow" type="button" id="gallery-prev" aria-label="前の立ち絵">&#8249;</button>
           <div class="gallery-meta" aria-live="polite" aria-atomic="true">
             <span class="gallery-meta-title" id="gallery-label">BASIC VISUAL</span>
-            <span class="gallery-meta-sub" id="gallery-count">01 / 03 — SWIPE TO CHANGE</span>
+            <span class="gallery-meta-sub" id="gallery-count">01 / 04 — SWIPE TO CHANGE</span>
             <div class="gallery-dots" id="gallery-dots" aria-label="立ち絵を選択"></div>
           </div>
           <button class="gallery-arrow" type="button" id="gallery-next" aria-label="次の立ち絵">&#8250;</button>
@@ -370,49 +375,23 @@
       <div><div class="kicker">DISTRIBUTION</div><h2>DOWNLOAD</h2></div>
       <div class="section-note">ガッツリ配布中です。</div>
     </div>
-    <div class="download equal-download-height">
+    <div class="download equal-download-height" id="retake-download">
       <div class="download-main">
         <div class="kicker">LATEST / RETAKE-2026</div>
         <h3>コンペキノソラRetake</h3>
         
-        <p>  日本語多音階連続音。主体6音階 + A4 裏声 + 邪悪囁き + グロウルに、
-  AIRY / HAZY / WEIGHTLESS / ETHEREAL な5音階表情音源「WEIGHTLESS」を同梱。</p>
-        <a class="btn primary" href="https://github.com/xueraven666/KonpekinoSora.Voicebank/releases/download/UTAU_Retake/Konpekinosora-Retake_plus_DLC.zip">DOWNLOAD — 827 MB</a>
+        <p>  日本語7音階のVCV連続音。本体にD#5を追加し、中高域スクリーム「S」を再収録しました。<br>
+        高域スクリーム「S+」、低域グロウル「S−」、邪悪囁き、6音階弱音源「WEIGHTLESS」を収録しました。</p>
+        <p class="retake-style-description">デスボイスのVCV音源を初めて試すマスターさんも、使い慣れているマスターさんも、気軽に使えるように仕上げました。</p>
+        <div class="buttons">
+          <a class="btn primary" href="https://github.com/xueraven666/KonpekinoSora.Voicebank/releases/download/UTAU_Retake/Konpekinosora-Retake_latest_20261220.zip">DOWNLOAD — 1.17 GB</a>
+        </div>
       </div>
       <div class="download-side">
         <img class="download-deco" src="assets/character-half.png" alt="">
         <div class="card-label">PACKAGE</div>
         <code>voicebank / README<br>Terms JA / ZH / EN<br>character info<br>credits</code>
         <p style="font-size:12px;color:#74809b;margin-top:18px">無断再配布禁止。制作者が3年以上完全に連絡不能となり公式配布も消失した場合のみ、規約条件下で保存目的ミラー可。</p>
-      </div>
-    </div>
-
-    <div class="download equal-download-height" id="weightless-download" style="margin-top:24px;">
-      <div class="download-main">
-        <div class="kicker">FREE DLC / EXPRESSION VOICEBANK</div>
-        <h3>WEIGHTLESS</h3>
-
-        <p>
-          泡沫のように淡く、霞がかった夢幻的で儚い、裏声ベースの5音階表情音源。<br>
-          宙に浮かぶような無重力感のある歌声で、既存音源との併用を推奨します。<br>
-          AIRY / HAZY / WEIGHTLESS / ETHEREAL
-        </p>
-
-        <a class="btn primary"
-           href="https://github.com/xueraven666/KonpekinoSora.Voicebank/releases/download/UTAU_DLC/Konpekinosora_DLC_Weightless.zip"
-           target="_blank" rel="noreferrer">
-          DOWNLOAD — FREE DLC
-        </a>
-      </div>
-
-      <div class="download-side">
-        <div class="card-label">WEIGHTLESS</div>
-        <code>5-PITCH JAPANESE VCV<br>AIRY / HAZY<br>WEIGHTLESS / ETHEREAL</code>
-
-        <p style="font-size:12px;color:#74809b;margin-top:18px">
-          コンペキノソラ［Retake］との併用を推奨。<br>
-          すでにRetake本体をお持ちの方向けの追加音源です。
-        </p>
       </div>
     </div>
 
@@ -472,7 +451,8 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
   const slides = [
     { src: 'assets/character-base.png', label: 'BASIC VISUAL', alt: 'コンペキノソラ・基本立ち絵' },
     { src: 'assets/character-crowdkill.png', label: 'CROWDKILL', alt: 'コンペキノソラ・CROWDKILL立ち絵' },
-    { src: 'assets/character-whisper.png', label: 'WHISPER', alt: 'コンペキノソラ・WHISPER立ち絵' }
+    { src: 'assets/character-whisper.png', label: 'WHISPER', alt: 'コンペキノソラ・WHISPER立ち絵' },
+    { src: 'assets/wrath.png', label: 'WRATH', alt: 'コンペキノソラ・Wrath衣装の立ち絵' }
     // Add future visuals here: { src: 'assets/character-new.png', label: 'NEW VISUAL', alt: '...' }
   ];
   const gallery = document.getElementById('character-gallery');
